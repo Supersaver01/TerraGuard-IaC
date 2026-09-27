@@ -1,0 +1,8 @@
+site_name: TerraGuard IaC
+site_description: Infrastructure-as-Code policy checks for Terraform and Kubernetes manifests
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
