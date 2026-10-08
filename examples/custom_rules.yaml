@@ -1,0 +1,3 @@
+# Illustrative extension point. Add custom rules in Python and register them in rules/registry.py.
+project: terraguard_iac
+custom_rules: []
