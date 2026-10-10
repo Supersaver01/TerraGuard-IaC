@@ -1,0 +1,4 @@
+[app]
+log_level = "INFO"
+report_dir = "reports"
+max_input_bytes = 5000000
