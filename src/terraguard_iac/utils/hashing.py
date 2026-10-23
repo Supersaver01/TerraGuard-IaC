@@ -1,0 +1,3 @@
+import hashlib
+
+def sha256_text(value): return hashlib.sha256(value.encode("utf-8")).hexdigest()
