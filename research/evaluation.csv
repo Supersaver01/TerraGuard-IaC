@@ -1,0 +1,3 @@
+case_id,expected_findings,observed_findings,notes
+synthetic-001,1,1,baseline fixture
+synthetic-002,0,0,hardened fixture
