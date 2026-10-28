@@ -1,0 +1,6 @@
+{
+  "event": "scan.completed",
+  "project": "terraguard_iac",
+  "source": "local-fixture",
+  "sensitive_data": "not included"
+}
