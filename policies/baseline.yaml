@@ -1,0 +1,3 @@
+name: baseline
+minimum_severity: info
+fail_on: [critical]
