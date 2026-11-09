@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "devsecops",
+    "name": "Synthetic TerraGuard IaC asset",
+    "attributes": {
+      "s3_public": true,
+      "encryption": false,
+      "security_group_open": true,
+      "iam_admin": true,
+      "logging": false,
+      "tls_version": 1.0999999999999999,
+      "public_ip": true,
+      "versioning": false,
+      "kms_missing": true,
+      "metadata_v1": true,
+      "backup": false,
+      "deletion_protection": false,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "s3_public": false,
+      "encryption": true,
+      "security_group_open": false,
+      "iam_admin": false,
+      "logging": true,
+      "tls_version": 2.2,
+      "public_ip": false,
+      "versioning": true,
+      "kms_missing": false,
+      "metadata_v1": false,
+      "backup": true,
+      "deletion_protection": true
+    }
+  }
+]
