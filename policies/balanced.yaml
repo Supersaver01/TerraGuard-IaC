@@ -1,0 +1,3 @@
+name: balanced
+minimum_severity: medium
+fail_on: [high, critical]
