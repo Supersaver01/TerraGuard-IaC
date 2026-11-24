@@ -1,0 +1,3 @@
+name: strict
+minimum_severity: low
+fail_on: [medium, high, critical]
