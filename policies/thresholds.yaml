@@ -1,0 +1,5 @@
+severity_thresholds:
+  critical: immediate
+  high: 7d
+  medium: 30d
+  low: 90d
